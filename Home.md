@@ -45,3 +45,4 @@ To enhance the quantity and quality of "Nice to meet you" greetings and to facil
 - Allow users to create custom questions for their members.
 - Users generate an organization URL, guide members to fill out the form, then review aggregated answers for each question.
 - Keep headings as one line; shorten long headings or adjust font size if needed.
+- Initially, the layout of the generated sheet is displayed. When a user clicks on an element, a modal opens for user input.
