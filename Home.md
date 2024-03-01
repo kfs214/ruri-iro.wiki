@@ -19,7 +19,6 @@ To enhance the quantity and quality of "Nice to meet you" greetings and to facil
 
 - Self-introduction sheet generation
 - Creation interface
-
 - Image cropping functionality
 
 ### Not To Do
@@ -28,3 +27,21 @@ To enhance the quantity and quality of "Nice to meet you" greetings and to facil
 - Implementing social media for Short-text posting
 - Including tile images (such as Instagram's 3x3 feed)
 - Implementing tag clouds
+
+## Pending Features and Improvements
+
+- Allow users to write longer, more detailed self-introductions, in a social media feed style.
+- Recognize multiple hashtags when a sentence with spaces is entered in the hashtag field.
+- Introduce a dark mode for a more comfortable viewing experience.
+- Support multiple languages to cater to users worldwide.
+- Organize the 'delegateToMe' question (`○○なら私にお任せ`) in its own section.
+- Let users add QR codes to their social media profiles.
+- Easily export self-introduction sheets to [`Canva`](https://www.canva.com/).
+- Add items to a matrix based on preferences and professions.
+- Ensure that the generated sheet is ready for printing with a 1:1.4 ratio.
+  - Portrait mode for text content from version 1.x.
+  - Landscape mode for adding image tiles.
+  - Keep a good resolution for JIS A5, about half of Legal Letter Size.
+- Allow users to create custom questions for their members.
+- Users generate an organization URL, guide members to fill out the form, then review aggregated answers for each question.
+- Keep headings as one line; shorten long headings or adjust font size if needed.
