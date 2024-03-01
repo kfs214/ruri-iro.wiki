@@ -1,15 +1,5 @@
-# RUri-iro wiki <!-- omit in toc -->
-
 Welcome to the RUri-iro wiki!  
 On this page, you'll discover our concept, basic design, scope, and ideas for future enhancements.
-
-## TOC <!-- omit in toc -->
-
-- [Why are we here?](#why-are-we-here)
-  - [Elevator Pitch](#elevator-pitch)
-- [Not-to-do List for Version 1.x](#not-to-do-list-for-version-1x)
-  - [To Do](#to-do)
-  - [Not To Do](#not-to-do)
 
 ## Why are we here?
 
